@@ -1,1 +1,1 @@
-# BMG-d-nem-projesi---Pixel-Art-Generator-
+# BMG-donem-projesi---Pixel-Art-Generator-
